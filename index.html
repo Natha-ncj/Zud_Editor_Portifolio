@@ -2,385 +2,380 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zud Editor | Edição de Vídeos Profissional</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zud Editor | Edição de Vídeos Profissional</title>
 
-    <link rel="icon" href="img/favicon.ico">
+  <link rel="icon" href="img/favicon.ico">
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#c8f53c',
+            'accent-dark': '#8fb22b',
+            surface: '#111111',
+            border: '#1e1e1e',
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS dedicado -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="bg-black text-gray-200 font-body antialiased">
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-black/85 backdrop-blur-md border-b border-zinc-900">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
 
-        <div class="container">
+      <a href="#" class="font-display font-extrabold text-lg tracking-tight">
+        ZUD<span class="text-accent">.</span>
+      </a>
 
-            <a class="navbar-brand" href="#">
-                <img src="img/Zud Editor.png" height="40">
-            </a>
+      <!-- Desktop links -->
+      <ul class="hidden md:flex gap-8">
+        <li><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li><a class="nav-link" href="#portfolio">Portfólio</a></li>
+        <li><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
 
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menu">
+      <!-- Mobile toggle -->
+      <button id="menu-btn" class="md:hidden text-gray-400 hover:text-white focus:outline-none" aria-label="Abrir menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
 
-                <span class="navbar-toggler-icon"></span>
-            </button>
+    </div>
 
-            <div class="collapse navbar-collapse" id="menu">
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3">
+      <a class="nav-link" href="#sobre">Sobre</a>
+      <a class="nav-link" href="#portfolio">Portfólio</a>
+      <a class="nav-link" href="#servicos">Serviços</a>
+      <a class="nav-link" href="#contato">Contato</a>
+    </div>
+  </nav>
 
-                <ul class="navbar-nav ms-auto">
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#sobre">Sobre</a>
-                    </li>
+  <!-- HERO -->
+  <section class="hero min-h-screen flex items-end pb-20 pt-40 px-6">
+    <div class="max-w-6xl mx-auto w-full">
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portfolio">Portfólio</a>
-                    </li>
+      <div class="hero-tag mb-6">
+        <span class="dot"></span>
+        Disponível para projetos
+      </div>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#servicos">Serviços</a>
-                    </li>
+      <h1 class="font-display font-extrabold text-5xl md:text-7xl leading-none tracking-tight max-w-2xl mb-6">
+        Vídeos que fazem as pessoas <em class="not-italic text-accent">parar de rolar.</em>
+      </h1>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contato">Contato</a>
-                    </li>
+      <p class="text-gray-400 font-light text-lg max-w-xl mb-10">
+        Editor especializado em conteúdo para redes sociais, marcas e criadores.
+        Do gameplay ao corporativo — cada corte com intenção.
+      </p>
 
-                </ul>
+      <div class="flex flex-wrap gap-4">
+        <a href="#contato" class="btn-primary">Iniciar projeto →</a>
+        <a href="#portfolio" class="btn-ghost">Ver portfólio</a>
+      </div>
 
-            </div>
+    </div>
+  </section>
 
+  <hr class="border-zinc-900 mx-6">
+
+
+  <!-- SOBRE -->
+  <section class="py-24 px-6" id="sobre">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+      <div class="reveal">
+        <p class="section-label">Sobre</p>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight mb-6">Nathan, o Zud.</h2>
+        <p class="text-gray-400 font-light leading-relaxed mb-4">
+          Editor de vídeo focado em estética minimalista e conteúdo que converte. Trabalho com criadores e marcas que querem presença visual consistente nas redes sociais.
+        </p>
+        <p class="text-gray-400 font-light leading-relaxed mb-4">
+          Meu processo é simples: entender o que a sua audiência precisa ver, e entregar exatamente isso — com ritmo, qualidade técnica e no prazo.
+        </p>
+        <p class="text-gray-400 font-light leading-relaxed">
+          Gameplays, reels, TikToks, vídeos corporativos. Se tem narrativa, eu edito.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4 reveal">
+
+        <div class="tool-card">
+          <div class="mb-3">
+            <img src="img/capcut_logo.png" class="w-10 h-10 object-contain" alt="CapCut">
+          </div>
+          <p class="font-display font-bold text-sm mb-1">CapCut</p>
+          <p class="text-xs text-gray-500">Ferramenta principal de edição</p>
         </div>
 
-    </nav>
-
-
-    <!-- HERO -->
-    <section class="hero">
-
-        <div class="container text-center">
-
-            <h1>Edição de Vídeos Profissional</h1>
-
-            <p>
-                Transformo suas ideias em conteúdo visual impactante.
-                Gameplays, reels, TikToks e vídeos profissionais para marcas.
-            </p>
-
-            <a href="#contato" class="btn btn-light btn-lg hero-btn">
-                Vamos Conversar
-            </a>
-
+        <div class="tool-card">
+          <div class="text-2xl mb-3">✂️</div>
+          <p class="font-display font-bold text-sm mb-1">Corte Rítmico</p>
+          <p class="text-xs text-gray-500">Edição sincronizada com áudio</p>
         </div>
 
-    </section>
-
-
-    <!-- SOBRE -->
-    <section class="py-5 bg-light" id="sobre">
-
-        <div class="container">
-
-            <h2 class="text-center mb-5">
-                Sobre Mim
-            </h2>
-
-            <div class="row align-items-start g-5">
-
-                <div class="col-md-6">
-
-                    <p>
-                        Olá! Sou Nathan ou Zud, como preferir, sou editor de vídeos especializado em estética minimalista
-                        e elegante, focado em elevar o valor da sua marca.
-                    </p>
-
-                    <p>
-                        Com experiência em diversos formatos de conteúdo,
-                        transformo ideias em vídeos profissionais.
-                    </p>
-
-                    <p>
-                        Meu foco é entregar vídeos com qualidade técnica,
-                        criatividade e pontualidade, trazendo o profissionalismo que sua marca precisa.
-                    </p>
-
-                </div>
-
-
-                <div class="col-md-6">
-
-                    <h4 class="mb-4">
-                        Ferramentas & Especialidades
-                    </h4>
-
-                    <div class="skill-box">
-
-                        <img src="img/capcut_logo.png">
-
-                        <span>
-                            <strong>CapCut</strong> — minha principal ferramenta de edição.
-                        </span>
-
-                    </div>
-
-
-                    <div class="skill-box">
-
-                        <img src="img/movie_icon.png">
-
-                        <span>
-                            <strong>Estilo Minimalista</strong> — edição elegante e limpa.
-                        </span>
-
-                    </div>
-
-
-                    <div class="skill-box">
-
-                        <img src="img/modelo_icon.png">
-
-                        <span>
-                            <strong>Múltiplos Formatos</strong> — vídeos para todas plataformas.
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+        <div class="tool-card">
+          <div class="mb-3">
+            <img src="img/modelo_icon.png" class="w-10 h-10 object-contain" alt="Formatos">
+          </div>
+          <p class="font-display font-bold text-sm mb-1">Multi-formato</p>
+          <p class="text-xs text-gray-500">Vertical, horizontal, quadrado</p>
         </div>
 
-    </section>
-
-
-    <!-- PORTFÓLIO -->
-    <section class="py-5" id="portfolio">
-
-        <div class="container">
-
-            <h2 class="text-center mb-5">
-                Portfólio
-            </h2>
-
-            <div class="row g-4">
-
-
-                <!-- PROJETO 1 -->
-                <div class="col-md-4">
-
-                    <div class="card shadow-sm portfolio-card">
-
-                        <div class="ratio ratio-16x9">
-
-                            <iframe
-                                src="https://www.youtube.com/embed/PSKUGS2HtXs"
-                                allowfullscreen>
-
-                            </iframe>
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <h5>
-                                Gameplay Dinâmico
-                            </h5>
-
-                            <p>
-                                Reedição focada em ritmo,
-                                cortes rápidos e narrativa
-                                para prender o público.
-                            </p>
-
-                            <span class="badge bg-dark">
-                                Gameplay
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PROJETO 2 -->
-                <div class="col-md-4">
-
-                    <div class="card shadow-sm portfolio-card">
-
-                        <div class="ratio ratio-16x9">
-
-                            <iframe
-                                src="https://www.youtube.com/embed/6r3wbiv8JtE"
-                                allowfullscreen>
-
-                            </iframe>
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <h5>
-                                Reels / TikTok
-                            </h5>
-
-                            <p>
-                                Edição otimizada para conteúdo curto,
-                                mais confortável e visualmente impactante.
-                            </p>
-
-                            <span class="badge bg-dark">
-                                Shorts
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PROJETO 3 -->
-                <div class="col-md-4">
-                    <div class="card shadow-sm portfolio-card">
-                        <div class="ratio ratio-16x9">
-
-                        <iframe
-                            src="https://drive.google.com/file/d/15nA_wJurtqByiHmXXjKT_HS42sorjlW7/preview"
-                            allow="autoplay"
-                            allowfullscreen>
-                            </iframe>
-
-                        </div>
-                        <div class="card-body">
-
-                            <h5>Imobiliário</h5>
-
-                            <p>
-                            Demonstração rápida do meu estilo de edição e ritmo visual.
-                            </p>
-
-                            <span class="badge bg-dark">
-                                Imobiliário
-                            </span>
-
-                        </div>
-                    </div>
-                </div>
-
-    </section>
-
-
-    <!-- SERVIÇOS -->
-    <section class="py-5 bg-light" id="servicos">
-
-        <div class="container">
-
-            <h2 class="text-center mb-5">
-                Serviços
-            </h2>
-
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="service-card">
-                        <div class="icon">📋</div>
-
-                        <h4>
-                            Edição para YouTube
-                        </h4>
-
-                        <p>
-                            Vídeos dinâmicos com cortes profissionais.
-                        </p>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4">
-                    <div class="service-card">
-                        <div class="icon">💼</div>
-
-                        <h4>
-                            Vídeos Corporativos
-                        </h4>
-
-                        <p>
-                            Conteúdo elegante para marcas e empresas.
-                        </p>
-                    </div>
-                </div>
-
-
-                <div class="col-md-4">
-                    <div class="service-card">
-                        <div class="icon">📱</div>
-                        <h4>
-                            Reels / TikTok
-                        </h4>
-
-                        <p>
-                            Conteúdo curto otimizado para redes sociais.
-                        </p>
-                    </div>
-                </div>
-            </div>
+        <div class="tool-card">
+          <div class="text-2xl mb-3">🎯</div>
+          <p class="font-display font-bold text-sm mb-1">Entrega Pontual</p>
+          <p class="text-xs text-gray-500">Prazos cumpridos, sempre</p>
         </div>
 
-    </section>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="border-zinc-900 mx-6">
 
 
-    <!-- CONTATO -->
-    <section class="py-5 text-center" id="contato">
+  <!-- PORTFÓLIO -->
+  <section class="py-24 px-6 bg-zinc-950" id="portfolio">
+    <div class="max-w-6xl mx-auto">
 
-        <div class="container">
+      <div class="reveal mb-12">
+        <p class="section-label">Portfólio</p>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight mb-3">Trabalhos recentes</h2>
+        <p class="text-gray-400 font-light max-w-xl">Uma seleção dos projetos que mais representam meu estilo e técnica.</p>
+      </div>
 
-            <h2>
-                Quer destacar seu conteúdo?
-            </h2>
+      <div class="grid md:grid-cols-3 gap-6">
 
-            <p class="mb-4">
-                Entre em contato e vamos conversar sobre seu projeto.
-            </p>
-
-            <div class="contact-buttons">
-
-                <a href="https://wa.me/qr/GMVUDZN64CY6D1" class="btn btn-dark">
-                    WhatsApp
-                </a>
-
-                <a href="mailto:zudeditor01@gmail.com" class="btn btn-dark">
-                    Email
-                </a>
-
-                <a href="https://www.instagram.com/natha_zud.editor" class="btn btn-dark">
-                    Instagram
-                </a>
-            </div>
+        <!-- PROJETO 1 -->
+        <div class="video-card reveal">
+          <div class="aspect-video">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/PSKUGS2HtXs"
+              allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="video-tag">Gameplay</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1">Gameplay Dinâmico</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Cortes rápidos, ritmo intenso e narrativa construída para prender do começo ao fim.</p>
+          </div>
         </div>
-    </section>
 
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <p>
-                © 2026 Zud Editor — Todos os direitos reservados.
-            </p>
+        <!-- PROJETO 2 -->
+        <div class="video-card reveal">
+          <div class="aspect-video">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/6r3wbiv8JtE"
+              allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="video-tag">Reels / TikTok</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1">Conteúdo Curto</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Edição otimizada para retenção em formato vertical, com hooks visuais nos primeiros segundos.</p>
+          </div>
         </div>
-    </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- PROJETO 3 -->
+        <div class="video-card reveal">
+          <div class="aspect-video">
+            <iframe
+              class="w-full h-full"
+              src="https://drive.google.com/file/d/15nA_wJurtqByiHmXXjKT_HS42sorjlW7/preview"
+              allow="autoplay" allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="video-tag">Imobiliário</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1">Vídeo Imobiliário</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Estilo clean e profissional, valorizando o espaço com ritmo visual cadenciado.</p>
+          </div>
+        </div>
+
+        <!-- PROJETO 4 -->
+        <div class="video-card reveal">
+          <div class="aspect-video">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/snPg0F1EJU8"
+              allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="video-tag">YouTube</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1">Projeto 4</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Edição com ritmo e narrativa construída para engajar do começo ao fim.</p>
+          </div>
+        </div>
+
+        <!-- PROJETO 5 -->
+        <div class="video-card reveal">
+          <div class="aspect-video">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/vH8NjenjiUo"
+              allowfullscreen loading="lazy">
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="video-tag">YouTube</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1">Projeto 5</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Cortes precisos e estética consistente para conteúdo de qualidade.</p>
+          </div>
+        </div>
+
+        <!-- PROJETO 6 — Reel Instagram (sem embed direto) -->
+        <a class="video-card reveal flex flex-col no-underline"
+           href="https://www.instagram.com/reel/DWMmnsLCRHf/?igsh=NmluN3hoODllZXR3"
+           target="_blank" rel="noopener">
+          <div class="aspect-video bg-zinc-900 flex flex-col items-center justify-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-pink-500" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span class="text-sm text-gray-400 font-medium">Ver Reel no Instagram</span>
+          </div>
+          <div class="p-5">
+            <span class="video-tag" style="border-color: rgba(225,48,108,.4); color: #e1306c;">Reel</span>
+            <h3 class="font-display font-bold text-base mt-2 mb-1 text-gray-200">Reel — Instagram</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Conteúdo vertical otimizado para retenção e engajamento nas redes sociais.</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="border-zinc-900 mx-6">
+
+
+  <!-- SERVIÇOS -->
+  <section class="py-24 px-6" id="servicos">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-12">
+        <p class="section-label">Serviços</p>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight mb-3">Como posso ajudar</h2>
+        <p class="text-gray-400 font-light">Formatos diferentes, mesma atenção ao detalhe.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+
+        <div class="service-card reveal">
+          <div class="text-3xl mb-4">📋</div>
+          <h3 class="font-display font-bold text-lg mb-2">Edição para YouTube</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">Vídeos dinâmicos com cortes profissionais, retenção e narrativa estruturada.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="text-3xl mb-4">💼</div>
+          <h3 class="font-display font-bold text-lg mb-2">Vídeos Corporativos</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">Conteúdo elegante para marcas e empresas com visual limpo e profissional.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="text-3xl mb-4">📱</div>
+          <h3 class="font-display font-bold text-lg mb-2">Reels / TikTok</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">Conteúdo curto otimizado para retenção, hooks e tendências das plataformas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="border-zinc-900 mx-6">
+
+
+  <!-- CONTATO -->
+  <section class="py-24 px-6 bg-zinc-950 text-center" id="contato">
+    <div class="max-w-2xl mx-auto">
+
+      <p class="section-label reveal">Contato</p>
+      <h2 class="font-display font-extrabold text-4xl md:text-5xl tracking-tight mb-4 reveal">Vamos trabalhar juntos?</h2>
+      <p class="text-gray-400 font-light mb-10 reveal">Me chama no WhatsApp, manda um email ou me segue no Instagram. Respondo rápido.</p>
+
+      <div class="flex flex-wrap gap-4 justify-center reveal">
+
+        <a href="https://wa.me/qr/GMVUDZN64CY6D1" target="_blank" rel="noopener"
+          class="contact-btn hover:border-green-400 hover:text-green-400">
+          📲 WhatsApp
+        </a>
+
+        <a href="mailto:zudeditor01@gmail.com"
+          class="contact-btn hover:border-accent hover:text-accent">
+          ✉️ Email
+        </a>
+
+        <a href="https://www.instagram.com/natha_zud.editor" target="_blank" rel="noopener"
+          class="contact-btn hover:border-pink-500 hover:text-pink-500">
+          📸 Instagram
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-black border-t border-zinc-900 py-6 px-6">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <span class="font-display font-extrabold text-base">ZUD<span class="text-accent">.</span></span>
+      <p class="text-xs text-gray-600">© 2026 Zud Editor — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+
+  <!-- SCROLL REVEAL -->
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 
 </body>
-
 </html>
